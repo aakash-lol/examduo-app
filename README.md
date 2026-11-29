@@ -8,7 +8,7 @@ React Native (Expo, TypeScript) implementation of the ExamDuo App Developer Inte
 
 | Home | Enroll WebView | Wi-Fi pop-up |
 | --- | --- | --- |
-| ![Home](screenshots/home.png) | ![WebView](screenshots/webview.png) | ![Wi-Fi](screenshots/wifi.png) |
+| ![Home](screenshots/home.png) | ![WebView](screenshots/webviewscreen.png) | ![Wi-Fi](screenshots/wifi.png) |
 
 ## Features
 
